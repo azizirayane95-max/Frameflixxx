@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b16" />
+    <meta
+      name="description"
+      content="Recherche un film dans la bibliothèque FrameFlix."
+    />
+    <title>Explorer les films — FrameFlix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/search.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="FrameFlix, accueil"
+          ><span class="brand-mark">F<span>✦</span></span
+          ><span>FRAME<span class="brand-light">FLIX</span></span></a
+        >
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a class="nav-link" href="index.html">Découvrir</a
+          ><a class="nav-link is-active" href="search.html" aria-current="page"
+            >Explorer</a
+          >
+        </nav>
+        <a class="nav-cta" href="index.html"
+          ><span>Retour à l'accueil</span><span aria-hidden="true">↗</span></a
+        >
+      </header>
+
+      <main class="page-main">
+        <section class="page-heading">
+          <p class="eyebrow">
+            <span class="live-dot"></span> LE CATALOGUE EST À TOI
+          </p>
+          <h1>Quel film<br /><span>tu cherches ?</span></h1>
+          <p>
+            Un titre, un acteur, une envie… Écris quelques lettres et laisse le
+            cinéma faire le reste.
+          </p>
+        </section>
+
+        <section class="search-panel" aria-label="Recherche de films">
+          <label class="search-label" for="movie-query"
+            >RECHERCHER DANS LA BIBLIOTHÈQUE</label
+          >
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span
+            ><input
+              id="movie-query"
+              type="search"
+              autocomplete="off"
+              placeholder="Ex. : Interstellar, Batman, Zendaya…"
+              aria-describedby="search-hint"
+            /><span class="input-shortcut">LIVE</span>
+          </div>
+          <p id="search-hint" class="search-hint">
+            Les résultats se mettent à jour automatiquement, sans recharger la
+            page.
+          </p>
+        </section>
+
+        <section class="results-section">
+          <div class="results-heading">
+            <div>
+              <p class="eyebrow">TON PROCHAIN FILM</p>
+              <h2 id="results-title">À toi de jouer.</h2>
+            </div>
+            <span id="results-count" class="mono-label"></span>
+          </div>
+          <div
+            id="search-status"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+          >
+            Commence par saisir un titre ou un nom.
+          </div>
+          <div id="search-grid" class="movie-grid" aria-live="polite"></div>
+          <div class="load-more-wrap">
+            <button
+              id="load-more-search"
+              class="button button-secondary"
+              type="button"
+              hidden
+            >
+              Voir plus de résultats <span aria-hidden="true">＋</span>
+            </button>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <a class="brand footer-brand" href="index.html"
+          ><span class="brand-mark">F<span>✦</span></span
+          ><span>FRAME<span class="brand-light">FLIX</span></span></a
+        >
+        <p>Le cinéma, image par image.</p>
+        <span class="footer-copy">© 2026 FRAMEFLIX — PROJET ÉTUDIANT</span>
+      </footer>
+    </div>
+  </body>
+</html>

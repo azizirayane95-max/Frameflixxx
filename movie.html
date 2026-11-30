@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b16" />
+    <meta
+      name="description"
+      content="Découvre toutes les informations sur ton film avec FrameFlix."
+    />
+    <title>Fiche du film — FrameFlix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/movie.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="FrameFlix, accueil"
+          ><span class="brand-mark">F<span>✦</span></span
+          ><span>FRAME<span class="brand-light">FLIX</span></span></a
+        >
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a class="nav-link" href="index.html">Découvrir</a
+          ><a class="nav-link" href="search.html">Explorer</a>
+        </nav>
+        <a class="nav-cta" href="search.html"
+          ><span>Rechercher un film</span><span aria-hidden="true">↗</span></a
+        >
+      </header>
+      <main class="page-main detail-main">
+        <a class="back-link" href="search.html">← Retour au catalogue</a>
+        <div
+          id="movie-status"
+          class="status-message"
+          role="status"
+          aria-live="polite"
+        >
+          Chargement de la fiche du film…
+        </div>
+        <section id="movie-detail" class="movie-detail" hidden></section>
+      </main>
+      <footer class="footer">
+        <a class="brand footer-brand" href="index.html"
+          ><span class="brand-mark">F<span>✦</span></span
+          ><span>FRAME<span class="brand-light">FLIX</span></span></a
+        >
+        <p>Le cinéma, image par image.</p>
+        <span class="footer-copy">© 2026 FRAMEFLIX — PROJET ÉTUDIANT</span>
+      </footer>
+    </div>
+  </body>
+</html>
