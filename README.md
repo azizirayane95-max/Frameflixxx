@@ -75,3 +75,4 @@ git commit -m "Ajout des pages et du design"
 
 Avant de rendre le projet, vérifie que le dépôt GitHub reste privé si c'est demandé par ton professeur, et n'ajoute pas ta clé API dans un dépôt public.
 # frameflixx
+# frameflixx
