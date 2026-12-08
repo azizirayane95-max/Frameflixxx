@@ -1,10 +1,8 @@
 import { API_KEY, API_BASE_URL } from "./config.js";
 
 function checkApiKey() {
-  if (!API_KEY) {
-    throw new Error(
-      "Ajoute d'abord ta clé API OMDb dans le fichier js/config.js.",
-    );
+  if (!API_KEY || API_KEY === "VOTRE_CLE_API") {
+    throw new Error("Ajoute ta clé API OMDb dans js/config.js.");
   }
 }
 
