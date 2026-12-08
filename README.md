@@ -74,5 +74,24 @@ git commit -m "Ajout des pages et du design"
 ```
 
 Avant de rendre le projet, vérifie que le dépôt GitHub reste privé si c'est demandé par ton professeur, et n'ajoute pas ta clé API dans un dépôt public.
+
 # frameflixx
+
 # frameflixx
+
+## Dépôt GitHub
+
+https://github.com/azizirayane95-max/Frameflixxx
+
+## Installation
+
+1. Ouvrir le projet dans VS Code.
+2. Copier js/config.example.js vers js/config.js.
+3. Ajouter sa clé API OMDb dans config.js.
+4. Lancer index.html avec Live Server.
+
+## Organisation Git
+
+- main : version stable du site.
+- develop : branche de développement.
+- feature/readme : amélioration de la documentation.
